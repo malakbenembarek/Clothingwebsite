@@ -289,7 +289,7 @@ footer {
 .fabrics-section {
     position: relative;
     height: 400px; /* Adjust height as needed */
-    background-image: url('bg-banner.webp'); /* Replace with your actual image path */
+    background-image: url('images/bg-banner.webp'); /* Replace with your actual image path */
     background-size: cover;
     background-position: center;
     display: flex;

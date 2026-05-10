@@ -155,7 +155,7 @@ header {
 }
 
 #slide2 {
-    background-image: url('coman.png');
+    background-image: url('images/coman.png');
 }
 
 .show {
@@ -288,50 +288,60 @@ button:hover {
     display: flex;
     justify-content: center;
     gap: 30px;
-    margin: 50px 0;
+    margin: 50px auto;
     flex-wrap: wrap;
+    max-width: 1120px;
 }
 
 .carousel-item {
-    flex: 0 0 250px;
+    flex: 1 1 260px;
     background: white;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
     overflow: hidden;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
+    display: flex;
+    flex-direction: column;
 }
 
 .carousel-item:hover {
     transform: translateY(-10px);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
 }
 
 .circle {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 20px;
     text-align: center;
+    width: 100%;
 }
 
 .circle img {
-    width: 150px;
-    height: 150px;
+    width: 100%;
+    height: 220px;
     object-fit: cover;
-    border-radius: 10px;
-    margin-bottom: 15px;
 }
 
 .circle p {
-    margin: 5px 0;
+    margin: 0;
+    padding: 18px 20px;
+    width: 100%;
     color: #333;
-    font-weight: 600;
+}
+
+.circle p:first-of-type {
+    padding-top: 20px;
+    font-size: 1rem;
+    font-weight: 700;
 }
 
 .circle p:last-child {
     color: #667eea;
-    font-size: 18px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding-bottom: 24px;
 }
 
 /* Separator Styling */
@@ -353,12 +363,12 @@ button:hover {
 
 /* Background for the first section */
 #background1 {
-    background-image: url('getidea.png');
+    background-image: url('images/getidea.png');
 }
 
 /* Background for the second section */
 #background2 {
-    background-image: url('manstyle.png');
+    background-image: url('images/manstyle.png');
 }
 
 /* Links Styling */

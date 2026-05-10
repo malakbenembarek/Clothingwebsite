@@ -65,7 +65,7 @@ body {
 
 /* Background Section */
 .contact-banner {
-    background-image: url('confash.jpg'); 
+    background-image: url('images/confash.jpg'); 
     background-size: cover;
     background-position: center;
     height: 70vh;

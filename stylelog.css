@@ -176,7 +176,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: url('faaashion.png') no-repeat center center fixed; /* Add your big background */
+    background: url('images/faaashion.png') no-repeat center center fixed; /* Add your big background */
     background-size: cover; /* Ensures the background image covers the entire viewport */
     margin: 0;
     padding: 0}
