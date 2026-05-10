@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Fashion Brand</title>
+    <link rel="stylesheet" href="about-style.css">
+</head>
+<body>
+    <div class="container2">
+        <!-- Menu Bar -->
+        <nav class="menu-container">
+            <img src="mylgo-removebg-preview.png" alt="Logo" class="logo">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="icons">
+                <a href="cart.html"><img src="cart-regular-24 (1).png" alt="Shopping Cart" class="icon"></a>
+                <a href="login.html"><img src="user-pin-regular-24.png" alt="User Info" class="icon"></a>
+            </div>
+        </nav>
+
+        <!-- Video Section -->
+        <header class="video-header">
+            <div class="video-container">
+                <video autoplay muted loop>
+                    <source src="fashion.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            <div class="header-content">
+                <h1><i>About Us</i></h1>
+            </div>
+        </header>
+
+        <!-- Image and Text Section -->
+        <section class="image-text-section">
+            <div class="content-wrapper">
+                <div class="images">
+                    <img src="ourmission.jpg" alt="Fashion Look 1" class="styled-image styled-image-top">
+                    <img src="ourstory.jpg" alt="Fashion Look 2" class="styled-image styled-image-bottom">
+                </div>
+                <div class="text-content">
+                    <h2>Our Unique Approach</h2>
+                    <p>At MY Signature Look, we believe in more than just clothing. We craft stories, celebrate cultures, and champion individuality with every stitch. Each piece is designed to make you feel empowered, confident, and entirely yourself.</p>
+                </div>
+            </div>
+        </section>
+<!-- Space and Transitioning Image Section -->
+<section class="transitioning-image-section">
+    <div class="centered-image">
+        <img src="img-round.webp" alt="Centered Highlight" class="transition-image">
+    </div>
+</section>
+<!-- Benefits Section -->
+<section class="benefits-section">
+    <!-- Button in the Middle -->
+    <div class="benefits-button-container">
+        <button class="benefits-button">Our Benefits</button>
+    </div>
+
+    <!-- Heading -->
+    <h2 class="benefits-heading">What We Offer</h2>
+
+    <!-- Grid with Three Squares -->
+    <div class="benefits-grid">
+        <div class="benefit-card">
+            <div class="card-content" style="background-image: url('offer-1.avif');">
+                <p> Unrivalled Customer Service</p>
+            </div>
+        </div>
+        <div class="benefit-card">
+            <div class="card-content" style="background-image: url('offer-2.avif');">
+                <p>Quality Assured</p>
+            </div>
+        </div>
+        <div class="benefit-card">
+            <div class="card-content" style="background-image: url('offer-3.avif');">
+                <p>Bespoke Solutions</p>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Fabrics Section -->
+<section class="fabrics-section">
+    <div class="fabrics-content">
+        <button class="fabrics-button">Fabrics</button>
+        <p class="fabrics-text">
+            All of the fabrics we supply are<br>
+            manufactured using the finest<br>
+            quality materials, and following<br>
+            best manufacturing processes.
+        </p>
+    </div>
+</section>
+<div class="values">
+    <h2>Our Values</h2>
+    <ul>
+        <li><strong>🌍 Sustainability:</strong> Eco-friendly fabrics & ethical production.</li>
+        <li><strong>🎨 Creativity:</strong> Express yourself with bold designs.</li>
+        <li><strong>🤝 Inclusivity:</strong> Fashion for every body, shape, and identity.</li>
+        <li><strong>🏆 Quality First:</strong> We use premium, long-lasting fabrics.</li>
+    </ul>
+</div>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Cookie policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                      <img src="instagram-logo-24.png" class="insta">
+                      <img src="twitter-logo-24.png" class="twitter">
+                      <img src="pinterest-logo-24.png" class="pintrest">
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Subscribe</h4>
+                    <p>Get exclusive offers and updates.</p>
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+                <!-- Region Selector -->
+            <div class="footer-section">
+                <h4>Select Your Region</h4>
+                <select id="region-select">
+                    <option value="" disabled selected>Choose your region</option>
+                    <option value="africa">Africa</option>
+                    <option value="asia">Asia</option>
+                    <option value="europe">Europe</option>
+                    <option value="north-america">North America</option>
+                    <option value="oceania">Oceania</option>
+                    <option value="south-america">South America</option>
+                </select>
+            </div>
+            </div>
+            <p class="footer-bottom">&copy; 2025 YourBrand. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+<script>
+    document.addEventListener("scroll", function () {
+        const section = document.querySelector(".transitioning-image-section");
+        const rect = section.getBoundingClientRect();
+
+        // Check if the section is visible in the viewport
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+            section.classList.add("scrolled");
+        } else {
+            section.classList.remove("scrolled");
+        }
+    });
+</script>
+</html>

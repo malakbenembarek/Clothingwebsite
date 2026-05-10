@@ -1,0 +1,109 @@
+/* General Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9; /* Light background color for a clean look */
+    color: #5F7470; /* Dark text for readability */
+}
+
+header {
+    background-color: #5F7470; /* Dark header background */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+/* Cart Container Styling */
+.cart-container {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+#cart-items {
+    margin-bottom: 20px;
+}
+
+/* Cart Items */
+.product-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ddd; /* Subtle divider between items */
+}
+
+.product-item:last-child {
+    border-bottom: none; /* Remove bottom border for last item */
+}
+
+.product-item h3 {
+    margin: 0;
+    font-size: 1.2em;
+    color: #444;
+}
+
+.product-item p {
+    margin: 0;
+    font-size: 1em;
+    color: #555;
+}
+
+/* Total Price Styling */
+.total {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-top: 20px;
+    text-align: right;
+}
+
+/* Buttons */
+button {
+    background-color: #5F7470; /* Green button color */
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5F7470; /* Darker green on hover */
+}
+
+button:active {
+    transform: scale(0.95); /* Subtle shrink effect on click */
+}
+
+.cart-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #5F7470;
+    color: #fff;
+    margin-top: 30px;
+}

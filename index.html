@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <p class="container">
+                <span class="left"><i>Free Shipping 15% off</i></span>
+                <span class="center"><i>Free Shipping 15% off</i></span>
+                <span class="right"><i>Free Shipping 15% off</i></span>
+            </p>
+        </nav>
+    </header>
+    <div class="container2">
+        <nav class="menu-container">
+            <img src="mylgo-removebg-preview.png" alt="Logo" class="logo">
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="icons">
+                <a href="cart.html"><img src="cart-regular-24.png" alt="Shopping Cart" class="icon"></a>
+                <a href="login.html"><img src="user-pin-regular-24.png" alt="User Info" class="icon"></a>
+            </div>
+        </nav>
+    </div>
+    <div id="hero">
+        <!-- Slideshow container -->
+        <div class="slideshow">
+            <div class="slide" id="slide1"></div>
+            <div class="slide" id="slide2"></div>
+        </div>
+    </div>
+    <!-- Women's Items Carousel -->
+    <h2 id="wa">Women's Items</h2>
+    <div class="product-carousel">
+        <div class="carousel-item" onclick="location.href='product1.html'">
+            <div class="circle">
+                <img src="greyhoodie3.jpg" >
+                <p >Grey printed hoodie</p>
+                <p >3500 DA</p>
+            </div>
+        </div>
+        <div class="carousel-item" onclick="location.href='product2.html'">
+            <div class="circle">
+                <img src="pinkdress.jpg" >
+                <p >Pink Floral Dress</p>
+                <p >4200 DA</p>
+            </div>
+        </div>
+        <div class="carousel-item" onclick="location.href='product3.html'">
+            <div class="circle">
+                <img src="whitepants.jpg" >
+                <p >White Summer pants</p>
+                <p >5000 DA</p>
+            </div>
+        </div>
+    </div>
+    <!-- Men's Items Carousel -->
+    <h2 id="wa">Men's Items</h2>
+    <div class="product-carousel">
+        <div class="carousel-item" onclick="location.href='product4.html'">
+            <div class="circle">
+                <img src="whitemanjacket.jpg" >
+                <p >White Racing Jacket</p>
+                <p ">5900 DA</p>
+            </div>
+        </div>
+        <div class="carousel-item" onclick="location.href='product5.html'">
+            <div class="circle">
+                <img src="greymanshirt.jpg" >
+                <p >Grey Washed Shirt</p>
+                <p>4200 DA</p>
+            </div>
+        </div>
+        <div class="carousel-item" onclick="location.href='product6.html'">
+            <div class="circle">
+                <img src="beigemanjacket.jpg" ">
+                <p >Beige Pull over Vest</p>
+                <p >3500 DA</p>
+            </div>
+        </div>
+    </div>
+<!-- Separator Section -->
+<div class="separator"></div>
+
+<!-- First Background Image Section -->
+<div class="background-section" id="background1">
+    <!-- Links below the first background -->
+    <div class="background-links">
+        <a href="everyday-clothing.html" class="left-link">Everyday Clothing</a>
+        <a href="outfit-finishers.html" class="center-link">Outfit Finishers</a>
+        <a href="must-have-bags.html" class="right-link">Must-Have Bags</a>
+    </div>
+</div>
+
+<!-- Another Separator -->
+<div class="separator"></div>
+
+<!-- Second Background Image Section -->
+<div class="background-section" id="background2">
+    <!-- Links below the second background -->
+    <div class="background-links">
+        <a href="essential-shirts.html" class="left-link">Essential Shirts</a>
+        <a href="style-man.html" class="center-link">Style Man</a>
+        <a href="jeans.html" class="right-link">Jeans</a>
+    </div>
+
+</div>
+</div>
+    </div>
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Cookie policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                  <img src="instagram-logo-24.png" class="insta">
+                  <img src="twitter-logo-24.png" class="twitter">
+                  <img src="pinterest-logo-24.png" class="pintrest">
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Subscribe</h4>
+                <p>Get exclusive offers and updates.</p>
+                <input type="email" placeholder="Enter your email">
+                <button>Subscribe</button>
+            </div>
+            <!-- Region Selector -->
+        <div class="footer-section">
+            <h4>Select Your Region</h4>
+            <select id="region-select">
+                <option value="" disabled selected>Choose your region</option>
+                <option value="africa">Africa</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <option value="north-america">North America</option>
+                <option value="oceania">Oceania</option>
+                <option value="south-america">South America</option>
+            </select>
+        </div>
+        </div>
+        <p class="footer-bottom">&copy; 2025 YourBrand. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
